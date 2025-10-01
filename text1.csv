@@ -1,0 +1,9 @@
+name,age,experience,salary,departments
+sunny,30,10,"30,000",data science
+abbey,34,9,28000,iot
+abbey,49,5,10000,big data
+parv,35,3,5000,big data
+sunny,33,6,28000,data science
+abbey,39,7,20000,data science
+parv,41,5,18000,iot
+sunny,30,3,10000,iot
